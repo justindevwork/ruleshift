@@ -1,0 +1,28 @@
+/* Portfolio Edition Theme — Editorial Midnight & Champagne (Committed Public Default) */
+
+:root {
+  --brand-canvas: #F9F8FC;
+  --brand-surface: #F3F2F7;
+  --brand-paper: #FFFFFF;
+  --brand-border: #E4E2EC;
+  --brand-ink: #1E1B2E;
+  --brand-primary: #43307A;
+  --brand-accent: #6D4CC2;
+  --brand-highlight: #FDE68A;
+  --brand-highlight-muted: rgba(167, 139, 250, 0.22);
+  --brand-muted: #5B586E;
+  --brand-hover-tint: #F5F3FF;
+  --brand-card-hover: #FAF9FF;
+
+  --topbar-border: rgba(167, 139, 250, 0.25);
+  --topbar-mark-border: rgba(253, 230, 138, 0.45);
+  --topbar-version-bg: rgba(253, 230, 138, 0.12);
+  --topbar-version-border: rgba(253, 230, 138, 0.35);
+  --topbar-dev-bg: rgba(109, 76, 194, 0.38);
+  --topbar-dev-border: rgba(253, 230, 138, 0.45);
+  --topbar-ghost-hover-border: rgba(253, 230, 138, 0.55);
+
+  --shadow-cta-hover: 0 4px 12px rgba(67, 48, 122, 0.22);
+  --shadow-panel-hover: 0 4px 14px rgba(67, 48, 122, 0.08);
+  --shadow-popover: 0 10px 26px rgba(30, 27, 46, 0.16);
+}

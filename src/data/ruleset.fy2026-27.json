@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "rulesetId": "au-fp-fy2026-27-baseline",
+  "isSyntheticTestFixture": false,
+  "effectiveFy": "FY2026–27",
+  "fyStartDate": "2026-07-01",
+  "fyEndDate": "2027-06-30",
+  "prevFyEndDate": "2026-06-30",
+  "reviewAnchors": {
+    "papertrail": "2026-10-22",
+    "plancheckCase01": "2026-12-01",
+    "plancheckCase02": "2026-10-15"
+  },
+  "regulatoryCitations": {
+    "asicAdviceUpdateLabel": "ASIC Financial Advice Update Sept 2026",
+    "papertrailDisclaimerFooter": "Synthetic FY2026–27 Educational Simulation — Not Financial Advice"
+  },
+  "atoStatutory": {
+    "effectiveDate": "2026-07-01",
+    "nextReviewDate": "2027-07-01",
+    "sgRatePct": 12.0,
+    "concessionalCapAud": 32500,
+    "carryForwardTsbCutoffAud": 500000,
+    "nonConcessionalAnnualCapAud": 130000,
+    "nonConcessionalBringForward3YrAud": 390000,
+    "priorBringForwardReference": {
+      "triggerFy": "FY2024–25",
+      "annualCapAud": 120000,
+      "locked3YrCapAud": 360000
+    },
+    "generalTransferBalanceCapAud": 2100000,
+    "medicareLevyPct": 2.0,
+    "residentTaxBrackets": [
+      { "id": "b1", "minAud": 0, "maxAud": 18200, "marginalRatePct": 0 },
+      { "id": "b2", "minAud": 18201, "maxAud": 45000, "marginalRatePct": 15 },
+      { "id": "b3", "minAud": 45001, "maxAud": 135000, "marginalRatePct": 30 },
+      { "id": "b4", "minAud": 135001, "maxAud": 190000, "marginalRatePct": 37 },
+      { "id": "b5", "minAud": 190001, "maxAud": null, "marginalRatePct": 45 }
+    ],
+    "minimumPensionDrawdownPct": { "ttrUnder65": 4.0, "abpAge65To74": 5.0 },
+    "cgtDiscountPct": 50.0,
+    "investmentBond125PctRuleCapMultiplier": 1.25
+  },
+  "servicesAustralia": {
+    "effectiveDate": "2026-09-20",
+    "nextReviewDate": "2027-03-20",
+    "agePensionQualifyingAge": 67,
+    "residencyRequirementYears": 10,
+    "earlyClaimWindowWeeks": 13,
+    "homeownerCouple": {
+      "assetsFullThresholdAud": 499000,
+      "assetsCutoffAud": 1121000,
+      "assetsTaperPer1000CombinedFnAud": 3.0,
+      "assetsTaperPer1000EligiblePartnerFnAud": 1.5,
+      "maxRatePerPartnerFnAud": 933.0
+    },
+    "deemingCoupleCombined": {
+      "lowerThresholdAud": 110600,
+      "lowerRatePct": 1.75,
+      "upperRatePct": 3.75
+    }
+  },
+  "practicePolicy": {
+    "atpValidityCalendarDays": 30,
+    "coolingOffCalendarDays": 14,
+    "licenseeCpiAssumptionPct": 2.5,
+    "papertrail": {
+      "ticket02": {
+        "legacyBalanceAud": 142000,
+        "minInsuranceRetentionAud": 6000,
+        "personalContributionAud": 15000
+      },
+      "ticket03": { "minWrapCashReserveAud": 5000 }
+    },
+    "plancheck": { "defaultPassThresholdPct": 80, "defaultMinFlawsToPass": 4 }
+  }
+}
